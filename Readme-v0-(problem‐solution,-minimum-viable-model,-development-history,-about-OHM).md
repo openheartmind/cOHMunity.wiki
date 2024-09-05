@@ -1,19 +1,5 @@
 # WISDOM
 
-Hi and welcome to the WISDOM system :)
-
-We're developing a generalizable open scientific framework for recognising and rewarding contributions to the commons, so that we can empower contributors and connect diverse communities with aligned goals. 
-
-### The Problem
-Fair recognition and reward are central challenges in collaborative efforts, especially in commons-oriented fields like art, open source and academia. An ideal system should capture, recognise and reward the unique qualities of every contribution, fostering trust and incentivising engagement. 
-
-Modern systems tend to be overly centralised, subjective, biased and/or unreliable, however, incentivising behaviours that reinforce the status quo rather than change it. More broadly, the use of incompatible systems limits the capacity for effective cooperation between organizations with aligned goals. 
-
-### Our Solution
-WISDOM is a flexible framework designed to crack the code of cultural change. By creating a standardised measure of gratitude for contributions, WISDOM aims to empower contributors and connect aligned communities in the pursuit of their common goals. 
-
-At the heart of WISDOM is an inclusive review protocol that incentivises feedback about diverse contributions. This input is then converted into a multidimensional representation of the unique qualities of every recorded contribution. Contributors can then be rewarded with tokens representing the collective gratitude for their contibutions, which can be paid forward in thanks to other people in turn. Contributor expertise and reliability can also be expressed numerically, creating a platform for people who consistently deliver value to their community. 
-
 
 ### A Generalizable Framework
 WISDOM is designed to be maximally inclusive to all communities. The MVM above is the simplest model possible for capturing quantitative meta-information -- information about the relative value of information. There are of course more nuanced ways to conduct reviews, but all of these can be considered derivatives of the MVM and could be valued accordingly (e.g., by valuing a lengthy written review in an equivalent number of pairwise comparisons). Communities are free to develop their own extensions to the core model, ideally sharing these developments publicly so that other communities can also adopt those extensions that make sense for them (and thanking each other accordingly). 
