@@ -1,0 +1,7 @@
+A collection of various vision statements used throughout the project. Just a dumping ground for now.
+
+- WISDOM is an open science framework that empowers communities to calculate the relative value of contributions through pairwise comparison reviews, so that contributors can be directly recognised and rewarded for the value they bring. 
+- WISDOM: An open science framework for community-driven value accounting
+- We're developing an open operating system for tracking, recognising and rewarding the creation of public goods and services, so that we can empower contributors and connect diverse communities with aligned goals. 
+- The Weighted Information Schema for Distributed Open Merit (WISDOM) is an open science and meta-research framework for estimating the relative value of contributions to diverse communities. It features an inclusive review protocol and a decentralised, autonomous process to estimate contribution value, which can be used to recognise, reward and respect contributors for the value they create. 
+
