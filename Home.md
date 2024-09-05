@@ -1,6 +1,4 @@
-Welcome to the WISDOM wiki!
-
-
+# Welcome to the WISDOM wiki!
 We're developing an open source framework for calculating the relative value of community contributions through pairwise comparison reviews, so that we can empower contributors and facilitate sharing between aligned communities. 
 
 ### The Problem
