@@ -1,5 +1,5 @@
 # Welcome to the WISDOM wiki!
-We're developing an open source framework for calculating the relative value of community contributions through pairwise comparison reviews, so that we can empower contributors and facilitate sharing between aligned communities. 
+We're developing an open science and meta-research framework for calculating the relative value of community contributions through pairwise comparison reviews, so that we can empower contributors and facilitate sharing between aligned communities. 
 
 ### The Problem
 Fair recognition and reward are central challenges in collaborative efforts, especially in commons-oriented fields like art, open source and academia. Modern recognition systems tend to be overly centralised, biased, and/or unreliable, incentivising behaviours that benefit the individual over the many. Moreover, the use of incompatible recognition systems between mission-aligned communities limits opportunities to cooperate and share resources in the pursuit of common goals.   
