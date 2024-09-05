@@ -14,14 +14,6 @@ WISDOM is a flexible framework designed to crack the code of cultural change. By
 
 At the heart of WISDOM is an inclusive review protocol that incentivises feedback about diverse contributions. This input is then converted into a multidimensional representation of the unique qualities of every recorded contribution. Contributors can then be rewarded with tokens representing the collective gratitude for their contibutions, which can be paid forward in thanks to other people in turn. Contributor expertise and reliability can also be expressed numerically, creating a platform for people who consistently deliver value to their community. 
 
-### Principles and Features
-- _Transparent_. Contributions and reviews are shared publicly, so you know what's going on behind the scenes.
-- _Inclusive_. Everyone is rewarded for their unique contributions, including reviews, meaning that everyone can contribute in the way that works for them.
-- _Replicable_. Open source and forkable, so you can stand on the shoulders of giants.
-- _Accessible_. Our review protocol is user-friendly and cognitively simple, so that anyone can contribute meaningful data no matter their circumstances.
-- _Collaborative_. Our crowd-based reward mechanism incentivises collaboration over competition.
-- _Diverse_. Our framework is flexible, scaleable and can be customised to the needs of different communities.
-- _Honest_. Transparent reviews and reliability metrics encourage honesty and guard against cheats. 
 
 ### A Generalizable Framework
 WISDOM is designed to be maximally inclusive to all communities. The MVM above is the simplest model possible for capturing quantitative meta-information -- information about the relative value of information. There are of course more nuanced ways to conduct reviews, but all of these can be considered derivatives of the MVM and could be valued accordingly (e.g., by valuing a lengthy written review in an equivalent number of pairwise comparisons). Communities are free to develop their own extensions to the core model, ideally sharing these developments publicly so that other communities can also adopt those extensions that make sense for them (and thanking each other accordingly). 
