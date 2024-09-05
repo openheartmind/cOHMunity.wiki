@@ -4,4 +4,6 @@ A collection of various vision statements used throughout the project. Just a du
 - WISDOM: An open science framework for community-driven value accounting
 - We're developing an open operating system for tracking, recognising and rewarding the creation of public goods and services, so that we can empower contributors and connect diverse communities with aligned goals. 
 - The Weighted Information Schema for Distributed Open Merit (WISDOM) is an open science and meta-research framework for estimating the relative value of contributions to diverse communities. It features an inclusive review protocol and a decentralised, autonomous process to estimate contribution value, which can be used to recognise, reward and respect contributors for the value they create. 
+- WISDOM (Weighted Information Schema for Distributed Open Merit) is a decentralised, autonomous value accounting framework for diverse communities.
+- WisdOHM is the name for the radically transparent app being developed by [OHM](https://app.clickup.com/t/860pb29x1) that empowers the [cOHMunity](https://app.clickup.com/t/860pb29p5) to determine the relative value of contributions to [OHM](https://app.clickup.com/t/860pb29x1) (e.g., ideas, actions and resources) and reward contributors with an expression of gratitude known as an [OHM Nom](https://app.clickup.com/t/2eb2x79).
 
