@@ -1,5 +1,6 @@
 A collection of various vision statements used throughout the project. Just a dumping ground for now.
 
+- WISDOM is an open science framework that empowers communities to self-evaluate the quality of diverse contributions and reward contributors directly for the value they create.
 - WISDOM is an open science framework that empowers communities to calculate the relative value of contributions through pairwise comparison reviews, so that contributors can be directly recognised and rewarded for the value they bring. 
 - WISDOM: An open science framework for community-driven value accounting
 - We're developing an open operating system for tracking, recognising and rewarding the creation of public goods and services, so that we can empower contributors and connect diverse communities with aligned goals. 
