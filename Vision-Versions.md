@@ -1,4 +1,4 @@
-A collection of various vision statements used throughout the project. Just a dumping ground for now.
+A collection of various vision statements used at various times and places throughout the project. Just a dumping ground for now.
 
 - WISDOM is an open science framework that empowers communities to self-evaluate the quality of diverse contributions and reward contributors directly for the value they create.
 - WISDOM is an open science framework that empowers communities to calculate the relative value of contributions through pairwise comparison reviews, so that contributors can be directly recognised and rewarded for the value they bring. 
