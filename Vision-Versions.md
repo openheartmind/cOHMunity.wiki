@@ -10,4 +10,5 @@ A collection of various vision statements used at various times and places throu
 - We’re building a decentralised value accounting framework that helps communities to quantify contribution value through open peer-review, so that we can recognise, reward and respect community contributors directly for their efforts. (-> [read more](https://github.com/openheartmind/WISDOM/wiki))
 - We’re building a decentralised value accounting framework that empowers communities to quantify the value of diverse contributions through open peer-review, so that contributors can be directly recognised, rewarded and respected for their efforts.
 - We’re building a decentralised value accounting framework for recognising the unique qualities of diverse contributions to a given community, so that contributors can be directly rewarded and respected for the value they bring to the community.
+- We’re building a decentralised value accounting framework that helps communities recognise the unique qualities of diverse contributions through open peer-review, so that contributors can be directly rewarded and respected for the value they bring to the community.
 
