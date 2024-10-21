@@ -14,4 +14,5 @@ A collection of various vision statements used at various times and places throu
 - We’re building an open value accounting framework that helps communities recognise the unique qualities of diverse contributions through decentralised peer-review, so that contributors can be directly rewarded and respected for the value they bring to the community.
 - We’re working with open scientists and developers to build a decentralised autonomous value accounting framework that uses open crowd-review to estimate contribution quality in standard units, so that commons-oriented communities can recognise contributions, empower contributors, and build bridges between aligned organisations.
 - We’re working with open scientists and developers to build a decentralised value accounting system that uses open peer-review to quantify contribution value in standard units, so that communities can recognise and reward contributors for the value they create
-- A radically inclusive, decentralized system for recognizing and rewarding contributions to the commons
+- ... a radically inclusive, decentralized system for recognizing and rewarding contributions to the commons
+- ... an open review, recognition and reward framework designed to connect and empower diverse communities 
