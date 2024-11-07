@@ -18,3 +18,4 @@ A collection of various vision statements used at various times and places throu
 - ... an open review, recognition and reward framework designed to connect and empower diverse communities 
 - We’re working with open scientists, meta-researchers and developers to build an autonomous valuation system for contributions to the commons, so that we can incentivise valuable contributions and connect communities with aligned intentions.
 - We’re working with developers, designers and researchers to build a decentralised, autonomous framework for the collective valuation of contributions, so that we can recognise and reward contributors and incentivise valuable contributions to the commons.
+- We’re working with developers, designers and researchers to build an open peer-review protocol and incentive mechanism for the collective valuation of contributions, so that we can recognise, reward and respect contributors to the commons.
