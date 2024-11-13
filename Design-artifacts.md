@@ -7,4 +7,6 @@
 6. [Contribution nomination form](https://forms.gle/WoWNJqXXw8Gs8a7L9)
 7. [Tiny OHM prototype](https://docs.google.com/spreadsheets/d/1HS7HFa9y6PfF61_wTuCAbj9RTHe94VLXulS0pDYgtns/edit?usp=sharing)
 8. [AIMOS prototype](https://docs.google.com/spreadsheets/d/1kQJM2kEVulzwXBQZuvR46wxaQY5_ohm0rbndIkdEkSE/edit?gid=625423238#gid=625423238)
+9. [Vibeclipse prototype](https://docs.google.com/spreadsheets/d/1qUVxebjFb6QsxzQUMST9EJrjW4kxW3EQS10JCKvy3vs/edit?usp=sharing) (incomplete)
+9. [Logische Phantasie prototype](https://docs.google.com/spreadsheets/d/1xTYGN85xDDsLZEHJe5PgZ-YmTopkWKpAlml3-xozRSg/edit?usp=sharing)
 9. [Funding the Commons prototype](https://docs.google.com/spreadsheets/d/1FRXtpjr8WlWNxiEmXDutwHYdBMz-qNKJUAnk_8kEfQo/edit?usp=sharing)
