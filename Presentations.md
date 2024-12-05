@@ -1,0 +1,24 @@
+
+
+2024
+- [ResBaz Victoria](https://docs.google.com/presentation/d/1vpptGh3xZeFBmqkBz6LqiU-vns0-4MslgRCM5h0LteM/edit?usp=sharing)
+- [AIMOS2024](https://docs.google.com/presentation/d/1dSGGPPHhB0XOVaOrunPS-4RLnQimJ0_vHoDEydZan7A/edit?usp=sharing)
+- [Devcon Regen Hub](https://docs.google.com/presentation/d/1y9rQzXj3PImfnRb9DXYm2qMC2-vAOHAQS-TlGGjAYkQ/edit?usp=sharing)
+- [Funding the Commons Design Jam](https://docs.google.com/presentation/d/1UNFRsAAi6RLVg9lWBeP8pVt35MwugkcnZGK9gaL4aI8/edit?usp=sharing) / [v1](https://docs.google.com/presentation/d/1v7aHOgTxgqLC224obel36m55g7ADR8BjZenwKceQX3Y/edit?usp=sharing)
+- [ShanHaiWoo](https://docs.google.com/presentation/d/1r65LnnU1xTlk54QNifzxo4uGjRVVjpUgnL0uemWw4S8/edit?usp=sharing)
+- [Desci Night](https://docs.google.com/presentation/d/17nn0WjnBchQHo5oAEJmBa4xU801ibbmD1442XMraCZw/edit?usp=sharing)
+- [Edge City](https://docs.google.com/presentation/d/1v7WIqgo2ltQQSt62OHgBbSEw1PNQzjlwHEaJN9gcJUU/edit?usp=sharing)
+- [ZuBerlin](https://docs.google.com/presentation/d/1DedYaolc2-TdIcVlfrjZyLk2VMXHuGuoEB9MIJdeRQo/edit?usp=sharing)
+- [SIPS2024](https://docs.google.com/presentation/d/1yMeD2pxJZQgJhImAkr3aCdRFq8iiVdag72p58lWN5RE/edit?usp=sharing)
+- [Zanzalu](https://docs.google.com/presentation/d/1E0DuvXyvlyKn0nRbWTEb9PonkADn0nAqTmotX3MBYtU/edit?usp=sharing)
+
+2023
+- [AIMOS2023](https://docs.google.com/presentation/d/1PDAqqHFCZsq3-z8pjbRob9QhcJ7vnTFwHxqXcuwGs2s/edit?usp=sharing) (Nov 2023)
+
+2022
+- [CBCS](https://docs.google.com/presentation/d/1JgwOAZcYhd2Wgo_rwrvr0HGcY0-CwbFmobAecwzJ2Y8/edit?usp=sharing)
+- [OA Working Group](https://docs.google.com/presentation/d/11J90zItEjZqhz_pNqgLZmVAITn7QC9S8MoZsuYsH6Uc/edit?usp=sharing)
+- [OHM Codesign Sprint](https://docs.google.com/presentation/d/1x3bzkgIaOw1gmJO33npFbbMX9KQfKvhIYLF_hhB8vXM/edit?usp=sharing)
+
+2021
+- ... see other presentations for pre-WISDOM ideas
