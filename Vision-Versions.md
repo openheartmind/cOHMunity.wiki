@@ -1,5 +1,6 @@
 A collection of various vision statements used at various times and places throughout the project. Just a dumping ground for now.
 
+Readme:
 - WISDOM is an open science framework that empowers communities to self-evaluate the quality of diverse contributions and reward contributors directly for the value they create.
 - WISDOM is an open science framework that empowers communities to calculate the relative value of contributions through pairwise comparison reviews, so that contributors can be directly recognised and rewarded for the value they bring. 
 - WISDOM: An open science framework for community-driven value accounting
@@ -20,3 +21,10 @@ A collection of various vision statements used at various times and places throu
 - We’re working with developers, designers and researchers to build a decentralised, autonomous framework for the collective valuation of contributions, so that we can recognise and reward contributors and incentivise valuable contributions to the commons.
 - We’re working with developers, designers and researchers to build an open peer-review protocol and incentive mechanism for the collective valuation of contributions, so that we can recognise, reward and respect contributors to the commons.
 - We’re working with open scientists, meta-researchers and developers to build an autonomous value accounting system for estimating the value of community contributions through open peer-review, so that we can empower, connect and celebrate contributors to the commons.
+- We’re working with developers, open scientists, and meta-researchers to build a collective valuation protocol for quantifying and standardizing the relative value of diverse contributions, so that we can empower public goods providers and connect communities in pursuit of the common good.
+- We're working with developers, open scientists, and meta-researchers to build a collective sensemaking platform for measuring the relative value of ideas, actions, and resources through an interoperable crowd-review protocol with direct rewards, fostering fair credit, engagement, and coordination between aligned communities.
+
+Website:
+- At Open Heart + Mind, we're developing a radically transparent, fair and inclusive framework for quantifying the relative value of diverse contributions (WISDOM), so that we can empower contributors and connect communities in pursuit of a collaborative, gift-based future.
+- We're developing an open-source Collective Sensemaking Platform to measure the relative value of ideas, actions, and resources across diverse communities ([WISDOM](https://openheartmind.org/research)), so that we can empower contributors and foster coordination to solve complex problems in the world today.
+- We're developing an open-source collective sensemaking platform to measure the relative value of ideas, actions, and resources across diverse communities ([WISDOM](https://openheartmind.org/research)), so that we can empower contributors, incentivise public goods, and coordinate to solve complex problems in the world today.
