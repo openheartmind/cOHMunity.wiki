@@ -1,12 +1,15 @@
 
 
-2024
+2024 
+Oct-Nov
 - ResBaz Victoria - [slides](https://docs.google.com/presentation/d/1vpptGh3xZeFBmqkBz6LqiU-vns0-4MslgRCM5h0LteM/edit?usp=sharing)
 - AIMOS2024 - [slides](https://docs.google.com/presentation/d/1dSGGPPHhB0XOVaOrunPS-4RLnQimJ0_vHoDEydZan7A/edit?usp=sharing)
 - Devcon Regen Hub - [slides](https://docs.google.com/presentation/d/1y9rQzXj3PImfnRb9DXYm2qMC2-vAOHAQS-TlGGjAYkQ/edit?usp=sharing), [recording](https://x.com/CoopSmout/status/1857741152214258002)
 - Funding the Commons Design Jam - [slides](https://docs.google.com/presentation/d/1UNFRsAAi6RLVg9lWBeP8pVt35MwugkcnZGK9gaL4aI8/edit?usp=sharing) / [v1](https://docs.google.com/presentation/d/1v7aHOgTxgqLC224obel36m55g7ADR8BjZenwKceQX3Y/edit?usp=sharing)
 - ShanHaiWoo - [slides](https://docs.google.com/presentation/d/1r65LnnU1xTlk54QNifzxo4uGjRVVjpUgnL0uemWw4S8/edit?usp=sharing)
 - Mu - [slides](https://docs.google.com/presentation/d/17nn0WjnBchQHo5oAEJmBa4xU801ibbmD1442XMraCZw/edit?usp=sharing)
+
+May-June
 - Edge City - [slides](https://docs.google.com/presentation/d/1v7WIqgo2ltQQSt62OHgBbSEw1PNQzjlwHEaJN9gcJUU/edit?usp=sharing), [recording](https://youtu.be/Y7bFKII9gPw)
 - ZuBerlin - [slides](https://docs.google.com/presentation/d/1DedYaolc2-TdIcVlfrjZyLk2VMXHuGuoEB9MIJdeRQo/edit?usp=sharing), [recording](https://youtu.be/LefjZNq6Kmg)
 - SIPS2024 - [slides](https://docs.google.com/presentation/d/1yMeD2pxJZQgJhImAkr3aCdRFq8iiVdag72p58lWN5RE/edit?usp=sharing)
