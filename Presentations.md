@@ -7,13 +7,14 @@
 - [Funding the Commons Design Jam](https://docs.google.com/presentation/d/1UNFRsAAi6RLVg9lWBeP8pVt35MwugkcnZGK9gaL4aI8/edit?usp=sharing) / [v1](https://docs.google.com/presentation/d/1v7aHOgTxgqLC224obel36m55g7ADR8BjZenwKceQX3Y/edit?usp=sharing)
 - [ShanHaiWoo](https://docs.google.com/presentation/d/1r65LnnU1xTlk54QNifzxo4uGjRVVjpUgnL0uemWw4S8/edit?usp=sharing)
 - [Desci Night](https://docs.google.com/presentation/d/17nn0WjnBchQHo5oAEJmBa4xU801ibbmD1442XMraCZw/edit?usp=sharing)
-- [Edge City](https://docs.google.com/presentation/d/1v7WIqgo2ltQQSt62OHgBbSEw1PNQzjlwHEaJN9gcJUU/edit?usp=sharing)
-- [ZuBerlin](https://docs.google.com/presentation/d/1DedYaolc2-TdIcVlfrjZyLk2VMXHuGuoEB9MIJdeRQo/edit?usp=sharing)
+- Edge City - [slides](https://docs.google.com/presentation/d/1v7WIqgo2ltQQSt62OHgBbSEw1PNQzjlwHEaJN9gcJUU/edit?usp=sharing), [recording](https://youtu.be/Y7bFKII9gPw)
+- ZuBerlin - [slides](https://docs.google.com/presentation/d/1DedYaolc2-TdIcVlfrjZyLk2VMXHuGuoEB9MIJdeRQo/edit?usp=sharing), [recording](https://youtu.be/LefjZNq6Kmg)
 - [SIPS2024](https://docs.google.com/presentation/d/1yMeD2pxJZQgJhImAkr3aCdRFq8iiVdag72p58lWN5RE/edit?usp=sharing)
 - [Zanzalu](https://docs.google.com/presentation/d/1E0DuvXyvlyKn0nRbWTEb9PonkADn0nAqTmotX3MBYtU/edit?usp=sharing)
+- Astera Open Science Demo night - [slides](https://docs.google.com/presentation/d/1yMeD2pxJZQgJhImAkr3aCdRFq8iiVdag72p58lWN5RE/edit?usp=sharing), [recording](https://youtu.be/yUmmEZqdGRw)
 
 2023
-- [AIMOS2023](https://docs.google.com/presentation/d/1PDAqqHFCZsq3-z8pjbRob9QhcJ7vnTFwHxqXcuwGs2s/edit?usp=sharing)
+- AIMOS2023 - [slides](https://docs.google.com/presentation/d/1PDAqqHFCZsq3-z8pjbRob9QhcJ7vnTFwHxqXcuwGs2s/edit?usp=sharing), [recording](https://youtu.be/NHgG599NoSk)
 
 2022
 - [CBCS](https://docs.google.com/presentation/d/1JgwOAZcYhd2Wgo_rwrvr0HGcY0-CwbFmobAecwzJ2Y8/edit?usp=sharing)
