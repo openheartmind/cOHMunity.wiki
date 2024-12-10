@@ -2,7 +2,7 @@
 1. [Plan of work, readme, user stories, summaries, etc](https://docs.google.com/document/d/14iv1TrWNvxVvLoRHmZFSu_huG_9I7uUPONhSgnDsNms/edit#heading=h.wfarslpk2chx) (readme since moved to Github) 
 2. [Backlog](https://docs.google.com/spreadsheets/d/1ANiXXCBDux92qbSaIYavb6TlQTT_3rO9D4Kb5CKW-mA/edit?gid=0#gid=0)
 3. [Miro board](https://miro.com/app/board/uXjVLcsuhyo=/) 
-4. [Figma](https://www.figma.com/design/h0hr7GNx25aV5DNZrHjutM/Wisdom-Wireframes?node-id=0-1&node-type=canvas&t=xBTntFZlG0Ja4pHh-0)
+4. [Wireframes](https://www.figma.com/design/h0hr7GNx25aV5DNZrHjutM/Wisdom-Wireframes?node-id=0-1&node-type=canvas&t=xBTntFZlG0Ja4pHh-0)
 5. [Project board/meeting notes](https://github.com/orgs/openheartmind/projects/12/views/1) 
 6. [MVP v0](https://wisdohm.openheartmind.org/)
 7. [Contribution nomination form](https://forms.gle/WoWNJqXXw8Gs8a7L9)
