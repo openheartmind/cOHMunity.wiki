@@ -28,3 +28,6 @@ Website:
 - At Open Heart + Mind, we're developing a radically transparent, fair and inclusive framework for quantifying the relative value of diverse contributions (WISDOM), so that we can empower contributors and connect communities in pursuit of a collaborative, gift-based future.
 - We're developing an open-source Collective Sensemaking Platform to measure the relative value of ideas, actions, and resources across diverse communities ([WISDOM](https://openheartmind.org/research)), so that we can empower contributors and foster coordination to solve complex problems in the world today.
 - We're developing an open-source collective sensemaking platform to measure the relative value of ideas, actions, and resources across diverse communities ([WISDOM](https://openheartmind.org/research)), so that we can empower contributors, incentivise public goods, and coordinate to solve complex problems in the world today.
+
+Facebook Page:
+- We are a community of artists, scientists and healers who are creating an inclusive framework for communities to recognise and reward good deeds, so that we can empower generous contributors and work together to respect people, culture and the environment
