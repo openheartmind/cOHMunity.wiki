@@ -23,6 +23,7 @@ Readme:
 - We’re working with open scientists, meta-researchers and developers to build an autonomous value accounting system for estimating the value of community contributions through open peer-review, so that we can empower, connect and celebrate contributors to the commons.
 - We’re working with developers, open scientists, and meta-researchers to build a collective valuation protocol for quantifying and standardizing the relative value of diverse contributions, so that we can empower public goods providers and connect communities in pursuit of the common good.
 - We're working with developers, open scientists, and meta-researchers to build a collective sensemaking platform for measuring the relative value of ideas, actions, and resources through an interoperable crowd-review protocol with direct rewards, fostering fair credit, engagement, and coordination between aligned communities.
+- We're building a collective sensemaking platform that empowers communities to self-determine the relative value of diverse contributions (e.g., ideas, actions, resources) using a simple and inclusive review protocol, with immediate rewards to incentivise engagement.
 
 Website:
 - At Open Heart + Mind, we're developing a radically transparent, fair and inclusive framework for quantifying the relative value of diverse contributions (WISDOM), so that we can empower contributors and connect communities in pursuit of a collaborative, gift-based future.
