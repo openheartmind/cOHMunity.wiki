@@ -11,3 +11,4 @@
 10. [Vibeclipse prototype](https://docs.google.com/spreadsheets/d/1qUVxebjFb6QsxzQUMST9EJrjW4kxW3EQS10JCKvy3vs/edit?usp=sharing) (incomplete)
 11. [Logische Phantasie prototype](https://docs.google.com/spreadsheets/d/1xTYGN85xDDsLZEHJe5PgZ-YmTopkWKpAlml3-xozRSg/edit?usp=sharing)
 12. [Funding the Commons prototype](https://docs.google.com/spreadsheets/d/1FRXtpjr8WlWNxiEmXDutwHYdBMz-qNKJUAnk_8kEfQo/edit?usp=sharing)
+(see [here](https://github.com/openheartmind/WISDOM/blob/main/documents/prototype-links.md) for more prototype document links)
