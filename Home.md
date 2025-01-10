@@ -1,5 +1,5 @@
 # Welcome to the WISDOM wiki!
-WISDOM (Weighted Information Schema for Distributed Open Merit) is a decentralised, autonomous value accounting framework for diverse communities. 
+WISDOM (Weighted Information System for Distributed Open Merit) is a decentralised, autonomous value accounting framework for diverse communities. 
 
 ### The Problem
 Fair recognition and reward are central challenges in collaborative efforts, especially in commons-oriented fields like art, open source and academia. Modern recognition systems tend to be overly centralised, biased, and/or unreliable, incentivising behaviours that benefit the individual rather than the collective. Moreover, mission-aligned communities tend to use distinct and incompatible recognition systems, limiting opportunities to cooperate and share resources in the pursuit of their respective missions.
