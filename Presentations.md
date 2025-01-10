@@ -1,4 +1,6 @@
-
+2025
+January
+- ZuGrama - [slides](https://docs.google.com/presentation/d/1r8iTu5PCWZrz77-mAEb4vktTlbQGYRAdy93jmg56reo/edit?usp=sharing)
 
 2024 
 Oct-Nov
