@@ -1,4 +1,7 @@
-A collection of various vision statements used at various times and places throughout the project. Just a dumping ground for now.
+We’re developing an open-source framework that empowers communities to evaluate and reward the value of diverse contributions through an inclusive peer-review process, fostering collaboration and coordination for the common good
+
+### Past / alternative versions
+A collection of various vision statements used at various times and places throughout the project.
 
 Readme:
 - WISDOM is an open science framework that empowers communities to self-evaluate the quality of diverse contributions and reward contributors directly for the value they create.
