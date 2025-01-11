@@ -5,5 +5,4 @@
 4. [Wireframes](https://www.figma.com/design/h0hr7GNx25aV5DNZrHjutM/Wisdom-Wireframes?node-id=0-1&node-type=canvas&t=xBTntFZlG0Ja4pHh-0)
 5. [Meeting notes](https://github.com/orgs/openheartmind/projects/12/views/1) 
 6. [MVP v0](https://wisdohm.openheartmind.org/)
-7. [Contribution nomination form](https://forms.gle/WoWNJqXXw8Gs8a7L9)
-8. [Spreadsheet prototypes](https://github.com/openheartmind/WISDOM/wiki/Spreadsheet-prototypes/)
+8. [Prototypes](https://github.com/openheartmind/WISDOM/wiki/Spreadsheet-prototypes/)
