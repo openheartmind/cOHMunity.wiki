@@ -1,9 +1,9 @@
 ### Design Artifacts
 1. [README](https://github.com/openheartmind/WISDOM)
 2. [Backlog](https://docs.google.com/spreadsheets/d/1ANiXXCBDux92qbSaIYavb6TlQTT_3rO9D4Kb5CKW-mA/edit?gid=0#gid=0)
-3. [Miro board](https://miro.com/app/board/uXjVLcsuhyo=/) 
+3. [Data model](https://miro.com/app/board/uXjVLcsuhyo=/) 
 4. [Wireframes](https://www.figma.com/design/h0hr7GNx25aV5DNZrHjutM/Wisdom-Wireframes?node-id=0-1&node-type=canvas&t=xBTntFZlG0Ja4pHh-0)
-5. [Project board/meeting notes](https://github.com/orgs/openheartmind/projects/12/views/1) 
+5. [Meeting notes](https://github.com/orgs/openheartmind/projects/12/views/1) 
 6. [MVP v0](https://wisdohm.openheartmind.org/)
 7. [Contribution nomination form](https://forms.gle/WoWNJqXXw8Gs8a7L9)
 8. [Tiny OHM prototype](https://docs.google.com/spreadsheets/d/1HS7HFa9y6PfF61_wTuCAbj9RTHe94VLXulS0pDYgtns/edit?usp=sharing)
