@@ -10,7 +10,7 @@
 4. [Logische Phantasie prototype](https://docs.google.com/spreadsheets/d/1xTYGN85xDDsLZEHJe5PgZ-YmTopkWKpAlml3-xozRSg/edit?usp=sharing)
 5. [Funding the Commons prototype](https://docs.google.com/spreadsheets/d/1FRXtpjr8WlWNxiEmXDutwHYdBMz-qNKJUAnk_8kEfQo/edit?usp=sharing) -- **simplest and most recent prototype**
 (see [here](https://github.com/openheartmind/WISDOM/blob/main/documents/prototype-links.md) for more prototype document links)
-6. [ZuGrama prototype](https://docs.google.com/spreadsheets/d/1v2bJGaLDsr6oYNB5jVcPEWGIZJgOn0GIwUi_8GJ-FDs/edit?usp=sharing)
+6. ZuGrama prototypes: [Group 1](https://docs.google.com/spreadsheets/d/1v2bJGaLDsr6oYNB5jVcPEWGIZJgOn0GIwUi_8GJ-FDs/edit?usp=sharing) | [Group 2](https://docs.google.com/spreadsheets/d/1aUJuhA2-8PrRaS7v1kip-KfKOrSfo-r4Neede_GwnGI/edit?usp=sharing)
 
 ### Other forms used for prototyping
 - OHM Festival (cancelled)
