@@ -1,5 +1,7 @@
-### WISDOM spreadsheet prototypes
+### Web3 prototype
+[WisdOHM](https://wisdohm.openheartmind.org/) -- demonstrates the pairwise valuation protocol and incentive mechanism: recognising the value of valuations themselves with immediate token rewards (top right corner)
 
+### Spreadsheet prototypes
 - Open Heart Mind: [festival prototype](https://docs.google.com/spreadsheets/d/1HS7HFa9y6PfF61_wTuCAbj9RTHe94VLXulS0pDYgtns/edit?usp=sharing), [project board](https://app.clickup.com/36615879/v/s/90030100669), [pre-event survey](https://docs.google.com/spreadsheets/d/1pQZDUxfWp-bcdKmXRrk9xqruLK9EkOj3TJ03FbdaIDM/edit?usp=sharing), [post-event survey](https://docs.google.com/spreadsheets/d/1tkwqzx2RmbYZXYHtkanUfepgWaoiAusp5NAXUO5jKNc/edit?usp=sharing) [report](https://github.com/openheartmind/WISDOM/blob/main/reports/v2-1_Tiny-OHM-post-review.md)
 - **AIMOS 2023**: [conference prototype](https://docs.google.com/spreadsheets/d/1kQJM2kEVulzwXBQZuvR46wxaQY5_ohm0rbndIkdEkSE/edit?gid=625423238#gid=625423238), [project board](https://github.com/orgs/openheartmind/projects/1), [report](https://github.com/openheartmind/WISDOM/blob/main/reports/v2-2_AIMOS-conference-survey.md) -- **most complete prototype**
 - Vibeclipse: [campout prototype](https://docs.google.com/spreadsheets/d/1qUVxebjFb6QsxzQUMST9EJrjW4kxW3EQS10JCKvy3vs/edit?usp=sharing) (incomplete), [project board](https://github.com/orgs/openheartmind/projects/8)
