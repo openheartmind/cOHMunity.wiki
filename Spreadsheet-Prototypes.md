@@ -4,8 +4,7 @@
 - **AIMOS20223**: [prototype](https://docs.google.com/spreadsheets/d/1kQJM2kEVulzwXBQZuvR46wxaQY5_ohm0rbndIkdEkSE/edit?gid=625423238#gid=625423238), [project board](https://github.com/orgs/openheartmind/projects/1), [report](https://github.com/openheartmind/WISDOM/blob/main/reports/v2-2_AIMOS-conference-survey.md) -- **most complete prototype**
 - Vibeclipse: [prototype](https://docs.google.com/spreadsheets/d/1qUVxebjFb6QsxzQUMST9EJrjW4kxW3EQS10JCKvy3vs/edit?usp=sharing) (incomplete)
 - Logische Phantasie: [prototype](https://docs.google.com/spreadsheets/d/1xTYGN85xDDsLZEHJe5PgZ-YmTopkWKpAlml3-xozRSg/edit?usp=sharing)
-- Funding the Commons: [prototype](https://docs.google.com/spreadsheets/d/1FRXtpjr8WlWNxiEmXDutwHYdBMz-qNKJUAnk_8kEfQo/edit?usp=sharing) -- **simplest and most recent prototype**
-(see [here](https://github.com/openheartmind/WISDOM/blob/main/documents/prototype-links.md) for more prototype document links)
+- Funding the Commons: [prototype](https://docs.google.com/spreadsheets/d/1FRXtpjr8WlWNxiEmXDutwHYdBMz-qNKJUAnk_8kEfQo/edit?usp=sharing)
 - ZuGrama: [Prototype 1](https://docs.google.com/spreadsheets/d/1v2bJGaLDsr6oYNB5jVcPEWGIZJgOn0GIwUi_8GJ-FDs/edit?usp=sharing) | [Prototype 2](https://docs.google.com/spreadsheets/d/1aUJuhA2-8PrRaS7v1kip-KfKOrSfo-r4Neede_GwnGI/edit?usp=sharing)
 
 ### Contribution nomination forms
