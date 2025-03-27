@@ -42,3 +42,4 @@ Other:
 - We’re building a decentralised valuation system that incentivises engagement with the collective valuation process, enabling direct rewards for contributors and efficient coordination between aligned communities.  
 - We’re building a free open-source system that incentivises participation in the process of valuing of contributions,   enabling direct rewards for contributors and efficient coordination between aligned communities. 
 - We’re building a free open-source system that helps communities determine the fair value of contributions, while incentivising engagement, enabling direct rewards for contributors and efficient coordination between aligned communities. 
+- WISDOM is a tool that helps communities determine the fair value of contributions, including evaluations, enabling automated rewards for contributors and efficient coordination between decentralised communities. 
