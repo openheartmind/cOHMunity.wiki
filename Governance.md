@@ -10,5 +10,3 @@ The tree analogy only goes so far, however, because unlike a real tree, the para
 
 ### WISDOM Forest
 Extending the analogy further, we could imagine a forest in which each tree represents a single community. Because WISDOM creates interoperable metrics, each of these trees can communicate with one another, allowing for efficient transfer between partner organisations -- like the vast underground network of living organisms that fosters communication between members of a diverse forest. 
-
-### Communication between Contributor Circles
