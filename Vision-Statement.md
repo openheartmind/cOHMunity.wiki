@@ -35,3 +35,10 @@ Website:
 
 Facebook Page:
 - We are a community of artists, scientists and healers who are creating an inclusive framework for communities to recognise and reward good deeds, so that we can empower generous contributors and work together to respect people, culture and the environment
+
+Other:
+- We’re developing a free open-source framework that empowers communities to determine the relative value of contributions in standardised units, while incentivising engagement, so they can reward contributors and coordinate with aligned communities.
+- We’re building a decentralised valuation system that incentivises community members to determine the fair value of contributions, enabling direct rewards for contributors and efficient coordination between aligned communities. 
+- We’re building a decentralised valuation system that incentivises engagement with the collective valuation process, enabling direct rewards for contributors and efficient coordination between aligned communities.  
+- We’re building a free open-source system that incentivises participation in the process of valuing of contributions,   enabling direct rewards for contributors and efficient coordination between aligned communities. 
+- We’re building a free open-source system that helps communities determine the fair value of contributions, while incentivising engagement, enabling direct rewards for contributors and efficient coordination between aligned communities. 
