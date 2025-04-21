@@ -9,6 +9,8 @@
 - Funding the Commons: [design jam prototype](https://docs.google.com/spreadsheets/d/1FRXtpjr8WlWNxiEmXDutwHYdBMz-qNKJUAnk_8kEfQo/edit?usp=sharing)
 - ZuGrama: [popup village prototype 1](https://docs.google.com/spreadsheets/d/1v2bJGaLDsr6oYNB5jVcPEWGIZJgOn0GIwUi_8GJ-FDs/edit?usp=sharing) | [Prototype 2](https://docs.google.com/spreadsheets/d/1aUJuhA2-8PrRaS7v1kip-KfKOrSfo-r4Neede_GwnGI/edit?usp=sharing)
 
+- [**Summary of all prototype results**](https://docs.google.com/spreadsheets/d/16E-6dk7uaPGzghDEXT0PEsZYj87tCopZqwodjzD-mC4/edit?usp=sharing)
+
 ### Contribution nomination forms
 - pre-Tiny OHM headline application [form](https://forms.gle/NU37P7XKVGBJuVSa7)
 - AIMOS2023 contribution nomination [form](https://forms.gle/yf5xeriQjMzN6h5k9) 
