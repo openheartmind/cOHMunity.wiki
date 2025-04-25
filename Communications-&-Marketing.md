@@ -1,18 +1,34 @@
-### Communications Channels
-- Mailchimp
+## Communications Channels
+
+### Internal (OHM and core contributor channels) 
+- Substack
 
 - OHM Community Facebook group
 - OHM Facebook page (plus stories)
-- Personal Facebook profile (plus stories)
+- Coops Facebook post (-> transfers to Instagram post via mobile ONLY) 
+- Coops Facebook story (-> transfers to Instagram post via mobile ONLY)
 
 - OHM Instagram (plus stories)
-- Personal Instagram (plus stories)
-
+- Coops Instagram (plus stories)
 - OHM X
-- Personal X
+- Coops X
 
-- OHM Business LinkedIn
-- Personal LinkedIn
+- OHM LinkedIn
+- Coops LinkedIn
 
 - OHM Telegram group
 - OHM Developer Telegram group
+
+- OHM website blog
+- Luma event page
+- Google Calendar events
+- Github Wiki
+- Github Discussions (not yet activated)
+
+### External (aligned communities)
+- Grounded Facebook
+
+
+#### Superceded
+- ~~Mailchimp~~
+- ~~Clickup~~
