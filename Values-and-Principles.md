@@ -1,4 +1,4 @@
-UNDER CONSTRUCTION...
+UNDER CONSTRUCTION... NOTE THAT WE ARE EXPLORING OUR COLLECTIVE VALUES DURING THE FIRST MONTH OF THE 2025 OHM COUNCIL SERIES, AND WILL UPDATE THIS PAGE WHEN THE RESULTS ARE IN.
 
 OHM draws inspiration from the values and principles of the Burning Man and Open Science movements, representing the Heart and the Mind of OHM. 
 
