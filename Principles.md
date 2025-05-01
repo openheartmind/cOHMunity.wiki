@@ -1,6 +1,6 @@
 UNDER CONSTRUCTION...
 
-OHM draws inspiration from the principles of the Burning Man and Open Science movements, representing the Heart and the Mind of OHM. 
+OHM draws inspiration from the values and principles of the Burning Man and Open Science movements, representing the Heart and the Mind of OHM. 
 
 From Open Science, we embrace:
 - Transparency – Sharing knowledge, processes, and decisions openly.
