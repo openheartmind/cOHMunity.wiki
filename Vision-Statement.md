@@ -47,4 +47,4 @@ Other:
 - We’re building an open scientific system that helps diverse stakeholders reach consensus on the relative value of diverse contributions, while incentivising engagement, enabling collective action and efficient coordination at scale.
 - We’re building an open scientific system that incentivises the collective valuation of every contribution to  a given community, enabling fair compensation and efficient coordination through interoperable value metrics.
 - We’re building an open peer-evaluation system to quantify the relative value of diverse contributions with respect to common goals and values, enabling fair compensation and collective action through interoperable value metrics. 
-- We're building a free open source system that empowers communities to give thanks for gifts, recognise and reward valuable contributions, and coordinate effectively to enhance the collective wellbeing of all sentient beings on Earth
+- We're building a free open source system that empowers communities to give thanks for gifts, recognise and reward valuable contributions, and coordinate globally in the service of all sentient beings on Earth
