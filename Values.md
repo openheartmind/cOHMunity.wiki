@@ -31,6 +31,6 @@ Principles of the WISDOM System:
 - _Honest_. Transparent reviews and reliability metrics encourage honesty and guard against cheats. 
 
 Participatory Governance:
-In May 2025, we ran a collective "value mapping" experiment to identify the most important values to our community with respect to achieving the OHM mission, then embedded these into the [OHM Covenant](https://github.com/openheartmind/cOHMunity/blob/main/COVENANT.md) as a proof-of-concept for dynamic, participatory goveranance. For full details of the experiment, see our [Value Mapping Report](https://github.com/openheartmind/cOHMunity/blob/main/reports/2025-05-23_Value-Mapping-Experiment.md).
+- In May 2025, we ran a collective "value mapping" experiment to identify the most important values to our community with respect to achieving the OHM mission, then embedded these into the [OHM Covenant](https://github.com/openheartmind/cOHMunity/blob/main/COVENANT.md) as a proof-of-concept for dynamic, participatory goveranance. For full details of the experiment, see our [Value Mapping Report](https://github.com/openheartmind/cOHMunity/blob/main/reports/2025-05-23_Value-Mapping-Experiment.md).
 
 
