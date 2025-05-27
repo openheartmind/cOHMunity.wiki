@@ -1,5 +1,3 @@
-UNDER CONSTRUCTION... NOTE THAT WE ARE EXPLORING OUR COLLECTIVE VALUES DURING THE FIRST MONTH OF THE 2025 OHM COUNCIL SERIES, AND WILL UPDATE THIS PAGE WHEN THE RESULTS ARE IN.
-
 OHM draws inspiration from the values and principles of the Burning Man and Open Science movements, representing the Heart and the Mind of OHM. 
 
 From Open Science, we embrace:
@@ -23,7 +21,6 @@ From Burning Man, we embrace:
 - Participation – Inviting everyone to co-create rather than spectate.
 - Immediacy – Valuing direct experience, presence, and connection.
 
-
 Principles of the WISDOM System:
 - _Transparent_. Contributions and reviews are shared publicly, so you know what's going on behind the scenes.
 - _Inclusive_. Everyone is rewarded for their unique contributions, including reviews, meaning that everyone can contribute in the way that works for them.
@@ -32,3 +29,8 @@ Principles of the WISDOM System:
 - _Collaborative_. Our crowd-based reward mechanism incentivises collaboration over competition.
 - _Diverse_. Our framework is flexible, scaleable and can be customised to the needs of different communities.
 - _Honest_. Transparent reviews and reliability metrics encourage honesty and guard against cheats. 
+
+Participatory Governance:
+In May 2025, we ran a collective "value mapping" experiment to identify the most important values to our community with respect to achieving the OHM mission, then embedded these into the [OHM Covenant](https://github.com/openheartmind/cOHMunity/blob/main/COVENANT.md) as a proof-of-concept for dynamic, participatory goveranance. For full details of the experiment, see our [Value Mapping Report](https://github.com/openheartmind/cOHMunity/blob/main/reports/2025-05-23_Value-Mapping-Experiment.md).
+
+
