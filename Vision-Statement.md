@@ -1,7 +1,7 @@
-We’re developing an open-source framework that empowers communities to evaluate and reward the value of diverse contributions through an inclusive peer-review process, fostering collaboration and coordination for the common good
+We’re building a free open-source system that helps communities express gratitude and value contributions to the commons, enabling fair recognition, engagement, and global collaboration.
 
 ### Past / alternative versions
-This project has proven tricky to frame, because it has many applications to different commuities and the framing depends on each case. Here's some alternative vision statements we've explored at various points throughout the project.
+This project has proven tricky to frame, because it has potential for diverse applications across communities and use cases. Here's some alternative vision statements we've explored at various points throughout the project.
 
 Readme:
 - WISDOM is an open science framework that empowers communities to self-evaluate the quality of diverse contributions and reward contributors directly for the value they create.
@@ -48,3 +48,4 @@ Other:
 - We’re building an open scientific system that incentivises the collective valuation of every contribution to  a given community, enabling fair compensation and efficient coordination through interoperable value metrics.
 - We’re building an open peer-evaluation system to quantify the relative value of diverse contributions with respect to common goals and values, enabling fair compensation and collective action through interoperable value metrics. 
 - We're building a free open source system that empowers communities to give thanks for gifts, recognise and reward valuable contributions, and coordinate globally in the service of all sentient beings on Earth
+- We’re developing an open-source framework that empowers communities to evaluate and reward the value of diverse contributions through an inclusive peer-review process, fostering collaboration and coordination for the common good
