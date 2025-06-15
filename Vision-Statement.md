@@ -2,8 +2,6 @@ We’re building a free, open-source system that helps communities express grati
 
 ### Past / alternative versions
 This project has proven tricky to frame, because it has potential for diverse applications across communities and use cases. Here's some alternative vision statements we've explored at various points throughout the project.
-
-Readme:
 - WISDOM is an open science framework that empowers communities to self-evaluate the quality of diverse contributions and reward contributors directly for the value they create.
 - WISDOM is an open science framework that empowers communities to calculate the relative value of contributions through pairwise comparison reviews, so that contributors can be directly recognised and rewarded for the value they bring. 
 - WISDOM: An open science framework for community-driven value accounting
@@ -27,16 +25,10 @@ Readme:
 - We’re working with developers, open scientists, and meta-researchers to build a collective valuation protocol for quantifying and standardizing the relative value of diverse contributions, so that we can empower public goods providers and connect communities in pursuit of the common good.
 - We're working with developers, open scientists, and meta-researchers to build a collective sensemaking platform for measuring the relative value of ideas, actions, and resources through an interoperable crowd-review protocol with direct rewards, fostering fair credit, engagement, and coordination between aligned communities.
 - We're building a collective sensemaking platform that empowers communities to self-determine the relative value of diverse contributions (e.g., ideas, actions, resources) using a simple and inclusive review protocol, with immediate rewards to incentivise engagement.
-
-Website:
 - At Open Heart + Mind, we're developing a radically transparent, fair and inclusive framework for quantifying the relative value of diverse contributions (WISDOM), so that we can empower contributors and connect communities in pursuit of a collaborative, gift-based future.
 - We're developing an open-source Collective Sensemaking Platform to measure the relative value of ideas, actions, and resources across diverse communities ([WISDOM](https://openheartmind.org/research)), so that we can empower contributors and foster coordination to solve complex problems in the world today.
 - We're developing an open-source collective sensemaking platform to measure the relative value of ideas, actions, and resources across diverse communities ([WISDOM](https://openheartmind.org/research)), so that we can empower contributors, incentivise public goods, and coordinate to solve complex problems in the world today.
-
-Facebook Page:
 - We are a community of artists, scientists and healers who are creating an inclusive framework for communities to recognise and reward good deeds, so that we can empower generous contributors and work together to respect people, culture and the environment
-
-Other:
 - We’re developing a free open-source framework that empowers communities to determine the relative value of contributions in standardised units, while incentivising engagement, so they can reward contributors and coordinate with aligned communities.
 - We’re building a decentralised valuation system that incentivises community members to determine the fair value of contributions, enabling direct rewards for contributors and efficient coordination between aligned communities. 
 - We’re building a decentralised valuation system that incentivises engagement with the collective valuation process, enabling direct rewards for contributors and efficient coordination between aligned communities.  
