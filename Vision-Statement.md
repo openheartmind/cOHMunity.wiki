@@ -1,4 +1,4 @@
-We’re building a free open-source system that helps communities express gratitude and value contributions to the commons, enabling fair recognition, engagement, and global collaboration.
+We’re building a free, open-source system that helps communities express gratitude and value contributions to the commons, supporting fair recognition, active engagement, and collaboration across aligned communities.
 
 ### Past / alternative versions
 This project has proven tricky to frame, because it has potential for diverse applications across communities and use cases. Here's some alternative vision statements we've explored at various points throughout the project.
