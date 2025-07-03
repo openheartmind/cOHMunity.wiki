@@ -42,3 +42,4 @@ This project has proven tricky to frame, because it has potential for diverse ap
 - We're building a free open source system that empowers communities to give thanks for gifts, recognise and reward valuable contributions, and coordinate globally in the service of all sentient beings on Earth
 - We’re developing an open-source framework that empowers communities to evaluate and reward the value of diverse contributions through an inclusive peer-review process, fostering collaboration and coordination for the common good
 - We’re building an open framework that helps communities recognise and quantify contributions through a standardised, participatory process—fostering collaboration and coordination for the common good.
+- Empowering communities to recognise and reward contributors through fair, participatory valuation—supporting coordination for the commons.
