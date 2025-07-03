@@ -41,3 +41,4 @@ This project has proven tricky to frame, because it has potential for diverse ap
 - We’re building an open peer-evaluation system to quantify the relative value of diverse contributions with respect to common goals and values, enabling fair compensation and collective action through interoperable value metrics. 
 - We're building a free open source system that empowers communities to give thanks for gifts, recognise and reward valuable contributions, and coordinate globally in the service of all sentient beings on Earth
 - We’re developing an open-source framework that empowers communities to evaluate and reward the value of diverse contributions through an inclusive peer-review process, fostering collaboration and coordination for the common good
+- We’re building an open framework that helps communities recognise and quantify contributions through a standardised, participatory process—fostering collaboration and coordination for the common good.
