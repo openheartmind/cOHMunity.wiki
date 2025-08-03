@@ -12,5 +12,7 @@
 - Oct 2024: Workshop co-hosted with Logische Phantasie, during which a new prototype is created to value contributions
 - Nov 2024: Funding the Commons Design Jam, during which a new prototype is created to value contributions to the Design Jam
 - Jan 2025: [ZuGrama prototype](https://openheartmind.org/zugrama-reflection-post/)
+- July 2025: [Prototype app](https://wisdom.openheartmind.org/) alpha-testing
+- August 2025: [Live gratitude mapping workshop at Simplifyre](https://open.substack.com/pub/coopersmout/p/burning-bright-mapping-gratitude)
 
-See more presentations [here](https://github.com/openheartmind/WISDOM/wiki/Presentations). Note that our first two years of development (2021-2023) were recorded in our transparent Clickup workspace (contact @CooperSmout for access). In 2024 we began recording work in Github.
+See more presentations [here](https://github.com/openheartmind/WISDOM/wiki/Presentations). Note that our first two years of development (2021-2023) were recorded in our transparent Clickup workspace (contact @CooperSmout for access). In 2024 we began recording work in Github. 
